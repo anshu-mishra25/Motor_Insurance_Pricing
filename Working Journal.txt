@@ -1,0 +1,11 @@
+--- DAY 1 ---
+>> First time working with random data, with no particular question in mind, only the fact that I have to use the data to inference and price a premium value like an actuary would.
+>> Exciting at first, but a mental blockhead as well knowing I have no experience and no idea on how to actually work with a data.
+>> I took Motor Insurance Pricing because the available data set - freqMPL2 - had 600,000+ size of data, as well as 12 columns of different variables, which is a lot to work on.
+>> So, the first issue I had to face was what to even take in a data and what to leave out, performing Exploratory Data Analysis (EDA) is the part of the process.
+>> Frequently looking at what each column represent and how is it represented, for example, in Bonus/Malus column, the values were written in numerical values, but the numerical values had to be segregated in terms of --- (<100, 100, >100) --- as that suggests whether a person is liable for bonus or malus or neutral.
+>> Also, another issue I stumbled upon was that since that data is huge for my mid tier PC to run (8GB RAM), I had to sample 20000 point data in order to plot the data.
+
+--- DAY 2 ---
+>> The data set being so huge also hinders with the fitting of the glm model. Tried all tricks and techniques to even 1000 sampled data points in order to fit it... But the R session was aborting after all that trial.
+>> In the end, finally, I learnt that well, there's a function called speedglm() which is absolutely similar in producing results as base glm() function... only the fact that it is faster and my system was able to compute the big data set in a very short time without aborting the session. A quite convenient and useful thing to learn.
