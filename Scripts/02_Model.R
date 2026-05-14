@@ -141,7 +141,7 @@ Sev_Model_Capped$aic # SIGNIFICANTLY BETTER
 # PURE PREMIUM PREDICTION -------------------------------------------------
 
 
-# Load models if starting fresh
+# Loading models 
 freq_model <- readRDS("models/freq_model.rds")
 sev_model  <- readRDS("models/sev_model.rds")
 Claim_Table <- readRDS("data/Claim_Table.rds")

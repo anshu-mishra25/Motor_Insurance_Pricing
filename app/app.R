@@ -4,9 +4,9 @@ library(speedglm)
 library(bslib)
 
 # Load models and data
-freq_model  <- readRDS("models/freq_model.rds")
-sev_model   <- readRDS("models/sev_model.rds")
-Claim_Table <- readRDS("data/freMTPL2freq_clean.rds")
+freq_model  <- readRDS("freq_model.rds")
+sev_model   <- readRDS("sev_model.rds")
+Claim_Table <- readRDS("Claim_Table.rds")
 
 # Custom theme
 app_theme <- bs_theme(
@@ -170,7 +170,7 @@ ui <- fluidPage(
                p(tags$strong("Dataset: "), 
                  "French Motor Third-Party Liability (MTPL) — ",
                  tags$a("CASdatasets", 
-                        href   = "http://cas.uqam.ca/pub/R/", 
+                        href   = "https://cas.uqam.ca/", 
                         target = "_blank")),
                p(tags$strong("Methodology: "), 
                  "Poisson GLM (claim frequency) × Gamma GLM (claim severity)"),
@@ -184,7 +184,7 @@ ui <- fluidPage(
                         style  = "margin-right: 16px; color: #0077b5;"
                ),
                tags$a(icon("github"), " GitHub", 
-                      href   = "https://github.com/yourrepo",  # replace
+                      href   = "https://github.com/anshu-mishra25/Motor_Insurance_Pricing",
                       target = "_blank",
                       style  = "color: #1d3557;"
                )
@@ -257,3 +257,4 @@ server <- function(input, output) {
 }
 
 shinyApp(ui, server)
+
